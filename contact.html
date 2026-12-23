@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — YOUR NAME</title>
+<meta name="description" content="Get in touch about frontend, design, or project management work." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav wrap">
+    <a href="index.html" class="logo">YOUR<span class="dot">.</span>NAME</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="contact.html" class="nav-cta">Let's talk</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="page-head wrap">
+    <span class="eyebrow">Contact</span>
+    <h1>Let's start with a conversation.</h1>
+    <p class="lede">Whether it's a role, a freelance project, or just a question about how something on this site was built — reach out.</p>
+  </div>
+
+  <section class="wrap">
+    <div class="contact-grid">
+      <div>
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="What are you looking to build?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+
+      <div>
+        <ul class="contact-list">
+          <li>
+            <span class="k">EMAIL</span>
+            <a class="v" href="mailto:you@example.com">you@example.com</a>
+          </li>
+          <li>
+            <span class="k">GITHUB</span>
+            <a class="v" href="#" target="_blank" rel="noopener">github.com/yourhandle</a>
+          </li>
+          <li>
+            <span class="k">LINKEDIN</span>
+            <a class="v" href="#" target="_blank" rel="noopener">linkedin.com/in/yourhandle</a>
+          </li>
+          <li>
+            <span class="k">LOCATION</span>
+            <span class="v">[Your city / remote]</span>
+          </li>
+        </ul>
+        <div class="avail-badge">Usually replies within 48 hours</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer wrap">
+  <div class="footer-row">
+    <span>© <span data-year></span> YOUR NAME. Built with HTML, CSS & JavaScript.</span>
+    <div class="footer-links">
+      <a href="mailto:you@example.com">Email</a>
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
